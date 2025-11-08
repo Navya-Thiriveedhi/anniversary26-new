@@ -1,17 +1,17 @@
 // Put your default images and captions here!
 const imagePaths = [
-  "navya.jpg",
-  "img2.jpg",
-  "img3.jpg",
-  "img4.jpg",
-  "img5.jpg"
+  "image.png",
+  "WhatsApp Image 2025-11-08 at 11.04.54 AM.jpeg",
+  "WhatsApp Image 2025-11-08 at 11.07.47 AM.jpeg",
+  "WhatsApp Image 2025-11-08 at 11.09.14 AM.jpeg",
+  "WhatsApp Image 2025-11-08 at 11.01.45 AM.jpeg"
 ];
 const captions = [
-  "Our special moments together.",
-  "Memories with laughter.",
-  "Cherished family time.",
-  "Forever together.",
-  "Celebrating love."
+  "Our special moments together!",
+  "Keep shining together,always!",
+  "Cherished family time!",
+  "Forever together!",
+  "Endless smiles,endless love!"
 ];
 
 document.getElementById("celebrateBtn").onclick = function() {
